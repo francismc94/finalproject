@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Haven Bookstore</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("library.png");
+    background-size: cover;
+            
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: #3e5641;
+            color: white;
+        }
+
+        .nav-btn {
+            background: #292623;
+            border: none;
+            padding: 10px 15px;
+            margin-left: 750px ;
+            cursor: pointer;
+            font-weight: bold;
+            color: white;
+             transition: left 0.3s ease;
+            
+            
+        }
+
+        .nav-btn a {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+
+              }
+        .mobile-nav {
+    position: absolute;
+    top: 80px;
+    right: 30px;
+    background: #292623;
+    display: none;
+    flex-direction: column;
+    min-width: 180px;
+    border-radius: 6px;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.mobile-nav a {
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #444;
+}
+
+.mobile-nav a:hover {
+    background: #3e5641;
+}      
+   
+      
+
+        .logo-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            background: #3e5641;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Center Navigation */
+        .center-nav {
+            text-align: center;
+            margin: 30px 0;
+           
+        }
+
+        .center-nav a {
+            text-decoration: none;
+           
+        }
+
+     
+
+        .center-nav button {
+            margin: 10px;
+            padding: 12px 20px;
+            border: none;
+            background: #3e5641;
+            color: white;
+            cursor: pointer;
+           
+        }
+
+        
+
+        /* Sections */
+        section {
+            padding: 40px 30px;
+            background: #c7b65e;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        /*Client Highlights*/
+
+        .highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 per row */
+    gap: 20px;
+    padding: 40px;
+    background: #c7b65e;
+}
+
+.highlight-item {
+    background: #3e5641;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.highlight-item h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.highlight-item p {
+    font-size: 14px;
+    color: #000000;
+}
+
+    
+        /* Promo Products */
+        .promo-products {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .promo-card {
+            width: 250px;
+            text-align: center;
+        }
+
+        .promo-card img {
+            width: 100%;
+        }
+
+        /* Product Gallery */
+        .product-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .product-gallery img {
+            width: 100%;
+        }
+
+        /* Footer */
+        footer {
+            background: #3e5641;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+
+    
+
+         input[type="email"] {
+            padding: 8px;
+            width: 200px;
+        }
+
+         button {
+            padding: 8px 15px;
+            background: #292623;
+            border: none;
+            cursor: pointer;
+        }
+
+           button:hover {
+      background: #0056b3;
+    }
+
+    .message {
+      margin-top: 10px;
+      
+    }
+
+        .social-icons i {
+            margin: 10px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .footer-nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+          .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-title">
+    <img src="logo.png.png" width="120">
+    <h1>Book Haven Bookstore</h1>
+    <button class="nav-btn" id="menuBtn">☰</button>
+    <nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">About</a>
+  <a href="community.html">Community</a>
+</nav>
+   
+</header>
+
+ <div class="center-nav">
+    
+    <button ><a style="color:white" href="index.html">HOME</a></button>
+    <button><a style="color:white" href="gallery.html">GALLERY</a></button>
+    <button><a style="color:white" href="about.html">ABOUT</a></button>
+    <button><a style="color:white" href="community.html">COMMUNITY</a></button>
+    
+    </div>
+
+
+<section class="highlights">
+    <h2>Client Highlights</h2>
+
+    <div class="highlights-grid">
+    <div class="highlight-item">
+        <h3>📚 Extensive Collection</h3>
+        <p>Thousands of books across fiction, non-fiction, academic, and children’s categories.</p>
+    </div>
+
+    <div class="highlight-item">
+        <h3>🌐 Modern & Digital Access</h3>
+        <p>Free Wi-Fi, online catalog, and access to e-books and digital resources.</p>
+    </div>
+
+    <div class="highlight-item">
+        <h3>☕ Comfortable Environment</h3>
+        <p>Cozy reading areas, natural lighting, and a welcoming atmosphere.</p>
+    </div>
+
+    <div class="highlight-item">
+        <h3>🕒 Flexible Hours</h3>
+        <p>Extended opening hours to support students, professionals, and families.</p>
+    </div>
+</div>
+</section>
+
+
+<section>
+    <h2>Shopping Products</h2>
+    <div class="promo-products">
+        <div class="promo-card">
+            <img src="Client3_Stickers.png" alt="">
+            <p>A set of four Book Haven Bookstore stickers that promote reading</p>
+        </div>
+        <div class="promo-card">
+            <img src="Client3_Notebook.png" alt="">
+            <p>A notebook with text on the cover that says Book Haven Bookstore</p>
+        </div>
+        <div class="promo-card">
+            <img src="Client3_ToteBag.png" alt="">
+            <p>A canvas tote bag with black lettering that says ALL I DO IS READ READ READ</p>
+        </div>
+    </div>
+</section>
+
+
+<section>
+    <h2>Products / Items</h2>
+    <div class="product-gallery">
+        <div class="promo-card">
+        <img src="Client3_Book1.png">
+        <p>Brie Mine 4Ever, a book for cheese lovers</p>
+    </div>
+    <div class="promo-card">
+        <img src="Client3_Book2.png">
+        <p>Glory Riders, a book about bikers</p>
+    </div>
+    <div class="promo-card">
+        <img src="Client3_Book3.png">
+        <p>Sorcerer’s Shadowed Chronicles, a fantasy book</p>
+    </div>
+    <div class="promo-card">
+        <img src="Client3_Magazine1.png">
+        <p>Ball, a magazine about pickleball</p>
+    </div>
+    
+</section>
+
+<footer>
+    <div>
+        <div class="subscribe-box">
+            <h3>Subscribe to our Newsletter</h3>
+           <form id="subscribeForm">
+      <input type="email" id="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <div class="message" id="message"></div>
+ <script>
+    document.getElementById("subscribeForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const email = document.getElementById("email").value;
+      const message = document.getElementById("message");
+
+      if (email) {
+        message.textContent = "✅ Thanks for subscribing!";
+        message.style.color = "white";
+        this.reset();
+      }
+    });
+  </script>
+        </div>
+
+        <div class="social-icons">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </div>
+
+    <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="community.html">Community</a>
+        </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileNav = document.getElementById("mobileNav");
+
+  menuBtn.addEventListener("click", () => {
+    mobileNav.style.display =
+      mobileNav.style.display === "flex" ? "none" : "flex";
+  });
+</script>
+
+</body>
+</html>
